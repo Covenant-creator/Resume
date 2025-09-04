@@ -1,0 +1,61 @@
+body{
+    width:50%;
+    margin:0 auto;
+}
+div{
+    text-align:center;
+}
+.mid{
+    background-color:none;
+}
+.sub{
+    padding:20px;
+    font-size:16px;
+}
+.right{
+    float:right;
+}
+.favicon{
+    vertical-align: middle;
+    margin-right:6px;
+    width:16px;
+    height:16px;
+}
+.favicon2{
+    vertical-align:middle;
+    margin-right:6px;
+    width:30px;
+    height:30px;
+}
+
+a{
+    padding:5px;
+    text-decoration:none;
+    color:black;
+}
+a:hover{
+    text-decoration:underline;
+    color:lightgray;
+}
+h2{
+    text-align:center;
+    border-top:2px solid ;
+    border-bottom:2px solid;
+    margin-bottom:0;
+}
+section{
+     line-height:1.6;
+}
+p{
+    margin-top:0;
+}
+h3{
+    margin-bottom:0;
+    text-align:left;
+}
+ul{
+    margin-top:0;
+}
+.work{
+    margin-bottom:0;
+}
